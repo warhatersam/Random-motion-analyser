@@ -1,0 +1,1 @@
+Takes in pixelated data of Brownian motions of particles and analysis overtime. It gives out plot average displacement and displacement squared overtime, and fit them with theoretical model of Random motion. 
